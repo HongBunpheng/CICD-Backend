@@ -72,7 +72,7 @@
         <version>3.4.2</version>
         <configuration>
           <to>
-            <image>ghcr.io/HongBunpheng/mini-ecommerce-backend:latest</image>
+            <image>ghcr.io/hongbunpheng/mini-ecommerce-backend:latest</image>
           </to>
           <from>
             <image>eclipse-temurin:17-jre</image>
